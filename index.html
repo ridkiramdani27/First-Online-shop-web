@@ -1,0 +1,80 @@
+﻿<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sempol Ayam Mantap — Toko Online Modern</title>
+    <meta name="description" content="Belanja kebutuhanmu dengan mudah, cepat, dan aman.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="#">
+        <span class="brand__icon">🛍️</span>
+        <span class="brand__name">Sempol Ayam Mantap</span>
+      </a>
+
+      <div class="header-actions">
+        <button id="themeToggle" class="ghost-btn" aria-label="Toggle dark mode">🌙</button>
+        <div class="cart-badge" aria-label="Jumlah produk di keranjang">
+          <span id="cartCount">0</span>
+        </div>
+      </div>
+    </div>
+
+    <p class="header-subtitle">Belanja mudah, cepat, dan aman — semua ada di sini.</p>
+  </header>
+
+  <main class="main">
+    <section class="catalog">
+      <div class="catalog-header">
+        <h2>Produk</h2>
+        <div class="filters">
+          <input id="searchInput" class="search" type="search" placeholder="Cari produk..." aria-label="Cari produk" />
+          <select id="sortSelect" class="sort" aria-label="Urutkan produk">
+            <option value="default">Urutkan</option>
+            <option value="priceAsc">Harga: Terendah</option>
+            <option value="priceDesc">Harga: Tertinggi</option>
+            <option value="nameAsc">Nama: A–Z</option>
+            <option value="nameDesc">Nama: Z–A</option>
+          </select>
+        </div>
+      </div>
+
+      <div id="produkList" class="produk-list" aria-live="polite"></div>
+    </section>
+
+    <aside class="cart" aria-label="Keranjang">
+      <div class="cart-header">
+        <h2>Keranjang</h2>
+        <p class="cart-subtitle">Tersimpan otomatis di browser</p>
+      </div>
+
+      <ul id="cartItems" class="cart-items" aria-live="polite"></ul>
+
+      <div class="cart-summary">
+        <div class="cart-summary__row">
+          <span>Total</span>
+          <span>Rp <span id="total">0</span></span>
+        </div>
+        <button id="checkoutBtn" class="primary-btn" type="button">Checkout</button>
+      </div>
+    </aside>
+  </main>
+
+  <footer class="site-footer">
+    <p>© <span id="year"></span> Atan & Dede Mart. Dibuat dengan ❤️.</p>
+  </footer>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <script src="first.js" defer></script>
+</body>
+
+</html>
